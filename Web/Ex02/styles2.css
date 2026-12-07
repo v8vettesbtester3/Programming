@@ -1,0 +1,53 @@
+/* General page formatting */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+
+    color: #333333;
+    background-color: #eeeeee;
+}
+
+
+/* Main heading */
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+
+    color: #174a70;
+
+    text-align: center;
+    text-transform: uppercase;
+
+    text-shadow: 2px 2px 3px #aaaaaa;
+}
+
+
+/* Secondary headings */
+
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+
+    color: rgb(35, 85, 120);
+}
+
+
+/* Paragraph formatting */
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+
+    color: #333333;
+}
+
+
+/* Image presentation */
+
+img {
+    opacity: 0.95;
+}
